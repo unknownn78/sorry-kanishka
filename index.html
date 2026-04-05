@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I’m Sorry Kanishka ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 550px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    p {
+      font-size: 15px;
+      color: #333;
+    }
+
+    /* Slideshow */
+    .slideshow {
+      width: 100%;
+      height: 200px;
+      position: relative;
+      margin: 20px 0;
+      overflow: hidden;
+      border-radius: 15px;
+    }
+
+    .slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      animation: slideShow 12s infinite;
+    }
+
+    .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .slide:nth-child(1) { animation-delay: 0s; }
+    .slide:nth-child(2) { animation-delay: 4s; }
+    .slide:nth-child(3) { animation-delay: 8s; }
+
+    @keyframes slideShow {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      30% { opacity: 1; }
+      40% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
+    .btn {
+      margin: 10px;
+      padding: 10px 20px;
+      border-radius: 25px;
+      border: none;
+      cursor: pointer;
+    }
+
+    #yesBtn {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    #noBtn {
+      background: #ccc;
+    }
+
+    #message {
+      display: none;
+      color: #ff4d6d;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>I’m Sorry, Kanishka ❤️</h1>
+
+  <!-- Slideshow -->
+  <div class="slideshow">
+    <div class="slide">
+      <img src="https://picsum.photos/500/300?random=1">
+    </div>
+    <div class="slide">
+      <img src="https://picsum.photos/500/300?random=2">
+    </div>
+    <div class="slide">
+      <img src="https://picsum.photos/500/300?random=3">
+    </div>
+  </div>
+
+  <p>
+    I understand now… I kept bringing up your past and that hurt you.
+  </p>
+
+  <p>
+    I’m really sorry, Kanishka. I want to change and be better for us.
+  </p>
+
+  <p>Can we start fresh again?</p>
+
+  <button class="btn" id="yesBtn" onclick="yesClick()">Yes ❤️</button>
+  <button class="btn" id="noBtn" onmouseover="moveNo()">No 🙈</button>
+
+  <p id="message">I promise this time will be different ❤️</p>
+</div>
+
+<audio autoplay loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3">
+</audio>
+
+<script>
+  function yesClick() {
+    document.getElementById("message").style.display = "block";
+  }
+
+  function moveNo() {
+    let btn = document.getElementById("noBtn");
+    btn.style.position = "absolute";
+    btn.style.top = Math.random() * window.innerHeight + "px";
+    btn.style.left = Math.random() * window.innerWidth + "px";
+  }
+</script>
+
+</body>
+</html>
